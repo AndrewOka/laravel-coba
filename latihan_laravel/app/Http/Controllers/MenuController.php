@@ -24,7 +24,6 @@ class MenuController extends Controller
     public function store(Request $request)
     {
         $request->validate([
-            'nama menu' => 'required',
             'deskripsi' => 'required',
             'harga' => 'required|numeric',
         ]);
